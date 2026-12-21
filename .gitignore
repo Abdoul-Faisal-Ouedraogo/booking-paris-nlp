@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+# La base est reconstruite par database/build_db.py à partir de data/raw/ (versionné)
+data/*.duckdb
+data/*.duckdb.wal
+# Documents personnels, non publiés
+GUIDE_PROJET.md
+Sujet Projet - Prog Text Mining - 2026 2027.pdf
+# Fichiers générés par LaTeX
+rapport/*.aux
+rapport/*.log
+rapport/*.out
+rapport/*.toc
+*.tar

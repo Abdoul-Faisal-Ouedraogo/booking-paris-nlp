@@ -1,0 +1,22 @@
+# Scraping
+selenium
+playwright
+beautifulsoup4
+requests
+# Base de données
+duckdb
+pandas
+# NLP
+spacy
+scikit-learn
+langdetect
+bertopic
+sentence-transformers
+wordcloud
+# Géographie
+geopy
+folium
+streamlit-folium
+# Application
+streamlit
+plotly
