@@ -1,0 +1,22 @@
+# Apparence de l'application : couleurs, police, arrondis.
+[server]
+enableStaticServing = true   # permet de lire la police dans static/
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+font = "Archivo"
+primaryColor = "#1f5fbf"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#eef2f5"
+textColor = "#1b2a3a"
+borderColor = "#cfd8df"
+baseRadius = "4px"
+headingFontWeights = [700, 650, 600]
+
+[[theme.fontFaces]]
+family = "Archivo"
+url = "app/static/archivo.woff2"
+weight = "100 900"
