@@ -16,3 +16,4 @@ rapport/*.log
 rapport/*.out
 rapport/*.toc
 *.tar
+data/raw/*.xlsx
