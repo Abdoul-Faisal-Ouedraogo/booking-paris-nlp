@@ -6,6 +6,7 @@ requests
 # Base de données
 duckdb
 pandas
+openpyxl
 # NLP
 spacy
 scikit-learn
